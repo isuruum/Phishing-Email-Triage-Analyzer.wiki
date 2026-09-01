@@ -424,7 +424,6 @@ See [Release Notes](../RELEASE_NOTES.md) for full history.
 - **[Installation](Installation)** - Setup guide
 - **[Quick Start](Quick-Start)** - 5-minute tutorial
 - **[User Guide](User-Guide)** - Feature documentation
-- **[API Reference](API-Reference)** - REST API
 - **[Security](Security)** - Security practices
 - **[Troubleshooting](Troubleshooting)** - Common issues
 - **[Configuration](Configuration)** - Settings
